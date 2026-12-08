@@ -32,6 +32,10 @@ extra_links:
     label:
       ru: Открыть бота
       en: Open the bot
+  - url: https://decimus-auditor-preview.vasiliy-garro.workers.dev/
+    label:
+      ru: Новый интерфейс аудитора — два режима
+      en: New auditor UI — two modes
 login_steps:
   - ru: "Посмотреть продукт — в демо: откройте ссылку демо и выберите роль — админ управляющей компании, бизнес-девелопер, админ партнёра или наблюдатель. Пароля нет, проверки и люди в демо выдуманы, данные сами возвращаются к исходным раз в час."
     en: "To see the product, use the demo: open the demo link and pick a role — management company admin, business developer, partner admin or observer. No password; the inspections and people in it are invented, and the data resets every hour."
@@ -53,6 +57,7 @@ demo:
     ru: Без пароля, выбор роли, данные выдуманные, сбрасываются раз в час
     en: No password, pick a role, invented data, resets every hour
 sources:
+  - GarroV/decimus prototypes/inspection-modes/README.md (публичный интерактивный прототип, ветка GarroV/auditor-modes-public-1208; данные в браузере, ИИ имитируется)
   - GarroV/decimus README.md («Что уже работает», «Где живёт»)
   - GarroV/decimus docs/06-mvp-bot.md (доступ к боту — привязкой к учётке в «Настройках», D286, D448)
   - GarroV/decimus docs/08-deploy.md (§8, прод на VPS)
