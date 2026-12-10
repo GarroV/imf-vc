@@ -28,6 +28,10 @@ link:
     ru: Открыть админку
     en: Open the admin
 extra_links:
+  - url: https://decimus-auditor-stand.vasiliy-garro.workers.dev/
+    label:
+      ru: Стенд приложения · две методологии
+      en: Auditor test stand · two methodologies
   - url: https://t.me/dodo_as_bot   # getMe бота на VPS, 28.09.2026
     label:
       ru: Открыть бота
@@ -69,3 +73,4 @@ sources:
   - "GarroV/decimus: тестовое пространство партнёра TEST (Словения) и учётка partner на проде, 15.10.2026 (D508, задача #870)"
   - GarroV/decimus progress.md (имя бота @dodo_as_bot) и getMe бота на VPS
   - "владелец, 28.09.2026: статус — в разработке"
+  - GarroV/decimus prototypes/auditor-stand/README.md (закрытый полный стенд, 10.12.2026)
